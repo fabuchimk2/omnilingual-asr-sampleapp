@@ -1,0 +1,5 @@
+omnilingual-asr
+torch
+torchaudio
+soundfile
+numpy
